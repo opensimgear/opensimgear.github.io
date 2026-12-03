@@ -529,7 +529,7 @@
                     </summary>
                     <div class="export-menu__panel">
                       <div class="export-menu__eyebrow">Print export</div>
-                      <div class="export-menu__copy">Deactivate any section before opening print preview.</div>
+                      <div class="export-menu__copy">Select the sections to include in the print preview.</div>
                       <label class="export-menu__option">
                         <input bind:checked={exportSections.image} type="checkbox" />
                         <span>3D view screenshot</span>
